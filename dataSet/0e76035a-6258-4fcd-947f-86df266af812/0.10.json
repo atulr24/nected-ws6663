@@ -1,0 +1,111 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "live": true,
+ "data": {
+  "createdAt": "2025-11-19T12:45:11.583Z",
+  "updatedAt": "2025-11-19T12:45:23.637Z",
+  "isDeleted": false,
+  "publishedAt": "2025-11-19T12:45:23.625Z",
+  "testedAt": "2025-11-19T12:45:17.925Z",
+  "entityId": "0e76035a-6258-4fcd-947f-86df266af812",
+  "name": "mongoDb",
+  "commitId": "commit-304dec9b-5d41-4ec9-a37a-efa42db39a51",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-11-19 12:45:11",
+   "description": "v1",
+   "timeStamp": "2025-11-19T12:45:23.623Z"
+  },
+  "fields": {
+   "text": {
+    "ColumnName": "text",
+    "DataType": "json",
+    "Order": 8,
+    "ExecutedValue": {
+     "$cond": {
+      "if": {
+       "$eq": [
+        "$Bool",
+        true
+       ]
+      },
+      "else": "NegativeReview",
+      "then": "PositiveReview"
+     }
+    }
+   },
+   "email": {
+    "ColumnName": "email",
+    "DataType": "string",
+    "Order": 6,
+    "ExecutedValue": "john.doe@example.com"
+   },
+   "Integer": {
+    "ColumnName": "Integer",
+    "DataType": "string",
+    "Order": 2,
+    "ExecutedValue": "100"
+   },
+   "movie_id": {
+    "ColumnName": "movie_id",
+    "DataType": "objectid",
+    "Order": 7,
+    "ExecutedValue": "573a1391f29313caabcd7da6"
+   },
+   "_id": {
+    "ColumnName": "_id",
+    "DataType": "objectid",
+    "Order": 4,
+    "ExecutedValue": "5a9427648b0beebeb6957b51"
+   },
+   "Bool": {
+    "ColumnName": "Bool",
+    "DataType": "boolean",
+    "Order": 3,
+    "ExecutedValue": false
+   },
+   "date": {
+    "ColumnName": "date",
+    "DataType": "dateTime",
+    "Order": 1,
+    "ExecutedValue": "2025-11-01T05:49:56Z"
+   },
+   "name": {
+    "ColumnName": "name",
+    "DataType": "string",
+    "Order": 5,
+    "ExecutedValue": "email@email.com"
+   }
+  },
+  "query": "db.comments.find({})",
+  "version": "0.10",
+  "connectorId": "3d678fd3-c57a-4d86-99ca-c0148eafbc99",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-304dec9b-5d41-4ec9-a37a-efa42db39a51",
+   "entityType": "dataSet",
+   "entityId": "0e76035a-6258-4fcd-947f-86df266af812",
+   "entityVersion": "0.10",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "3d678fd3-c57a-4d86-99ca-c0148eafbc99",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-11-19T12:45:16.331479Z",
+   "updatedAt": "2025-11-19T12:45:23.633237Z"
+  }
+ ]
+}
